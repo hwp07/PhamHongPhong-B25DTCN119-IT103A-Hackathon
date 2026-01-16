@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: rgb(235, 235, 235);
+}
+
+.header {
+  width: 100%;
+  padding: 20px;
+  text-align: center;
+  color: white;
+  background-color: #2f3a4a;
+  position: fixed;
+}
+
+.header h1 {
+  margin-bottom: 10px;
+}
+
+.header h1::before {
+  content: "📚";
+}
+
+.header a {
+  text-decoration: none;
+  color: white;
+  padding: 10px;
+}
+
+.header a:hover {
+  text-decoration: underline;
+}
+
+.banner img {
+  padding: 110px 0;
+  width: 100%;
+  height: 320px;
+}
+
+.banner-menu {
+  position: absolute;
+  top: 200px;
+  left: 55%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 30px;
+  width: 890px;
+}
+
+.banner-menu h2 {
+  margin-bottom: 20px;
+}
+
+.section {
+  margin-top: -100px;
+}
+
+.section .intro {
+  border: 1px solid rgb(181, 181, 181);
+  background-color: white;
+  padding: 20px 12px;
+  display: inline-block;
+  margin-left: 25%;
+}
+
+.intro p {
+  padding: 15px;
+}
+
+.section .book {
+  border: 1px solid rgb(181, 181, 181);
+  background-color: white;
+  padding: 20px 10px;
+  margin-top: 20px;
+  margin-left: 25%;
+  width: fit-content;
+}
+
+.list {
+  display: flex;
+  padding: 30px;
+  gap: 30px;
+}
+
+.items {
+  border: 1px solid rgb(181, 181, 181);
+}
+
+.content p {
+  background-color: rgb(235, 235, 235);
+  text-align: center;
+}
+
+.manage-book {
+  border: 1px solid rgb(181, 181, 181);
+  background-color: white;
+  padding: 20px 10px;
+  margin-top: 20px;
+  margin-left: 25%;
+  width: 935px;
+}
+
+.manage-book table {
+  border-collapse: collapse;
+  text-align: center;
+  width: 900px;
+  margin-top: 10px;
+  margin-left: 15px;
+}
+
+table th {
+  font-weight: bold;
+  background-color: rgb(232, 232, 232);
+}
+
+.service {
+  border: 1px solid rgb(181, 181, 181);
+  background-color: white;
+  padding: 20px 10px;
+  margin-top: 20px;
+  margin-left: 25%;
+  width: 935px;
+}
+
+.service input {
+  width: 900px;
+  height: 30px;
+  margin-top: 10px;
+  margin-left: 15px;
+}
+
+.service button {
+  width: 900px;
+  height: 30px;
+  margin-top: 10px;
+  margin-left: 15px;
+  background-color: #2f3a4a;
+  color: white;
+}
+
+.service button:hover {
+  background-color: #00e6b3;
+}
+
+.footer {
+  background-color: #2f3a4a;
+  width: 100%;
+  height: 80px;
+  margin-top: 20px;
+}
+
+.footer p {
+  color: white;
+  text-align: center;
+  position: relative;
+  top: 35px;
+}

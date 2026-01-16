@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Quản Lý Thư Viện</title>
+  </head>
+  <body>
+    <div class="header">
+      <h1>THƯ VIỆN SINH VIÊN</h1>
+      <div class="menu">
+        <a href="index.html">Trang chủ</a>
+        <a href="#book">Sách</a>
+        <a href="#service">Mượn sách</a>
+        <a href="#contact">Liên hệ</a>
+      </div>
+    </div>
+
+    <div class="main">
+      <div class="banner">
+        <img src="banner.jpg" />
+
+        <div class="banner-menu">
+          <h2>Hệ Thống Quản Lý Thư Viện</h2>
+          <p>📖 Tri thức - Kết nối - Phát triển</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="intro">
+          <h3>📘 Giới thiệu thư viện</h3>
+          <p>
+            Thư viện sinh viên là nơi lưu trữ và cung cấp các tài liệu học tập,
+            nghiên cứu phục vụ sinh viên và giảng viên trong nhà trường.
+          </p>
+        </div>
+
+        <div class="book" id="book">
+          <h3>📚 Danh mục sách</h3>
+          <div class="book-list">
+            <div class="list">
+              <div class="items">
+                <img src="first-book.jpg" />
+                <div class="content">
+                  <p>Lập trình Web</p>
+                  <p>Thể loại: CNTT</p>
+                </div>
+              </div>
+
+              <div class="items">
+                <img src="second-book.jpg" />
+                <div class="content">
+                  <p>Cơ sở dữ liệu</p>
+                  <p>Thể loại: CNTT</p>
+                </div>
+              </div>
+
+              <div class="items">
+                <img src="third-book.jpg" id="third-book" />
+                <div class="content">
+                  <p>Kỹ năng học tập</p>
+                  <p>Thể loại: Kỹ năng</p>
+                </div>
+              </div>
+
+              <div class="items">
+                <img src="forth-book.jpg" />
+                <div class="content">
+                  <p>Toán rời rạc</p>
+                  <p>Thể loại: Toán học</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="manage-book">
+          <h3>📊 Quản lý sách</h1>
+          <table border="1">
+            <thead>
+              <tr>
+                <th>Mã sách</th>
+                <th>Tên sách</th>
+                <th>Tác giả</th>
+                <th>Tình trạng</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>S001</td>
+                <td>Lập trình Web</td>
+                <td>Nguyễn Văn A</td>
+                <td>Còn</td>
+              </tr>
+
+              <tr>
+                <td>S002</td>
+                <td>Cở sở dữ liệu</td>
+                <td>Trẩn Thị B</td>
+                <td>Hết</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="service" id="service">
+          <h3>📝 Mượn sách</h3>
+          <form>
+            <input placeholder="Họ và tên" />
+            <br />
+            <input placeholder="Mã sinh viên" />
+            <br />
+            <input placeholder="Tên sách cần mượn" />
+            <br>
+            <button type="submit">Gửi yêu cầu</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy 2026 Thư viện Sinh viên</p>
+    </div>
+  </body>
+</html>
